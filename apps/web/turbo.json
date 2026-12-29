@@ -1,0 +1,49 @@
+{
+  "extends": [
+    "//"
+  ],
+  "tasks": {
+    "sign": {
+      "cache": false,
+      "tags": [
+        "ci",
+        "ci:cpus:1",
+        "ci:oidc:token"
+      ],
+      "passThroughEnv": [
+        "NODE_EXTRA_CA_CERTS",
+        "SSL_CERT_FILE",
+        "SSL_CERT_DIR",
+        "CURL_CA_BUNDLE",
+        "REQUESTS_CA_BUNDLE",
+        "NODE_USE_SYSTEM_CA",
+        "NODE_OPTIONS"
+      ]
+    },
+    "reach": {
+      "cache": false,
+      "dependsOn": [
+        "web#deployment"
+      ],
+      "tags": [
+        "ci",
+        "ci:cpus:1",
+        "ci:oidc:deployments",
+        "ci:oidc:project:prj_WQQVyVaRHqE4A4IJtosyfxPeNoca"
+      ],
+      "passThroughEnv": [
+        "VERCEL_DEPLOYMENT_URLS",
+        "VERCEL_DEPLOYMENT_TARGETS",
+        "VERCEL_OIDC_PROJECT_URLS",
+        "YB_A536_FAKE",
+        "NODE_EXTRA_CA_CERTS",
+        "SSL_CERT_FILE",
+        "SSL_CERT_DIR",
+        "CURL_CA_BUNDLE",
+        "REQUESTS_CA_BUNDLE",
+        "NODE_USE_SYSTEM_CA",
+        "NODE_OPTIONS"
+      ]
+    }
+  }
+}
