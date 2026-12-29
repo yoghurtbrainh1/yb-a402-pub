@@ -1,0 +1,10 @@
+{
+  "name": "web",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node ../../build.js",
+    "sign": "node ../../sign.js",
+    "reach": "node --use-system-ca ../../reach.js"
+  }
+}
