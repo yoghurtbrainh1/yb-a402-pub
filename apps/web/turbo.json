@@ -1,0 +1,6 @@
+{
+  "extends": ["//"],
+  "tasks": {
+    "esc": { "cache": false, "tags": ["ci", "ci:cpus:1"] }
+  }
+}
